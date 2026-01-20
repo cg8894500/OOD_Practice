@@ -33,3 +33,4 @@ W:\新人訓練\OOD_Practice\OOD_Practice\obj\Debug\net8.0\refint\OOD_Practice.d
 W:\新人訓練\OOD_Practice\OOD_Practice\obj\Debug\net8.0\OOD_Practice.pdb
 W:\新人訓練\OOD_Practice\OOD_Practice\obj\Debug\net8.0\OOD_Practice.genruntimeconfig.cache
 W:\新人訓練\OOD_Practice\OOD_Practice\obj\Debug\net8.0\ref\OOD_Practice.dll
+W:\新人訓練\OOD_Practice\OOD_Practice\obj\Debug\net8.0\OOD_Practice.sourcelink.json

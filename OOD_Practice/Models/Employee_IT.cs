@@ -8,10 +8,22 @@
         public Employee_IT(string id, string name) : base(id, name) // 需求1.9.2: 建構式傳入員編、姓名，初始化父類別
         {
             // 需求1.9.3: 部門屬於資訊部 - 透過資訊部的AddEmployee建立雙向關聯
-            Department_IT.Instance.AddEmployee(this);
+            Department department = new Department("資訊部");
+            this.SetDepartment(department);
         }
 
-        internal override void SetDepartment(IDepartment? department) // 需求1.9.4: 複寫設定部門內部方法
+        // internal override void SetDepartment(IDepartment? department) // 需求1.9.4: 複寫設定部門內部方法
+        // {
+        //     // 需求1.9.4.1: 傳入的部門只能是資訊部(或null)
+        //     if (department != null && department.Name != "資訊部")
+        //     {
+        //         throw new InvalidOperationException("資訊部員工只能被指派至資訊部。");
+        //     }
+        //
+        //     base.SetDepartment(department);
+        // }
+        
+        internal void SetDepartment(IDepartment? department) // 需求1.9.4: 複寫設定部門內部方法
         {
             // 需求1.9.4.1: 傳入的部門只能是資訊部(或null)
             if (department != null && department.Name != "資訊部")
@@ -19,7 +31,10 @@
                 throw new InvalidOperationException("資訊部員工只能被指派至資訊部。");
             }
 
-            base.SetDepartment(department);
+
+            IEmployee IEmployee = (IEmployee)this;
+            IEmployee.SetDepartment(department);
+            //base.SetDepartment(department);
         }
     }
 }

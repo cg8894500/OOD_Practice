@@ -6,8 +6,14 @@ namespace OOD_Practice.Models
     {
         private readonly List<IEmployee> _employees = new List<IEmployee>();
 
-        public IReadOnlyList<IEmployee> Employees => _employees.AsReadOnly(); // 實作員工清單 只讀屬性
 
+        public IReadOnlyList<IEmployee> Employees => _employees.AsReadOnly(); // 實作員工清單 只讀屬性
+        
+        //public IReadOnlyList<IEmployee> Employees3 { get {return _employees;} } // 實作員工清單 只讀屬性
+        //public IList<IEmployee> Employees2 => _employees; // 實作員工清單 只讀屬性
+       
+        //public IEmployee[] Employees4 { get {return _employees.ToArray();} } // 實作員工清單 只讀屬性
+        
         public string Name { get; } // 實作部門名稱 唯讀屬性
 
         public Department(string departmentName) // 傳入部門名稱的建構式
